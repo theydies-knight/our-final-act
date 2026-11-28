@@ -1,11 +1,12 @@
 ---
 title: Real Bazaar in Eltabbar
 ---
+
 # Summary
 
 Five former circus performers—[[Barleighann]], [[Cidrian Lythe|Cidrian]], [[Jaq]], [[Vaelis Duskborn|Vaelis]], and [[Wren 'Sixx' Bran|Wren]]—strolled across [[Eltabbar]] on the first day of Tarsakh. In years past, [[Red Wizards]] crushed their traveling troupe because wearing red violated Thayan law. The five companions maintained an underground speakeasy in the Warehouse Ward. As they wandered into the bustling Bazaar Ward for Market First Day, each adventurer recalled fragments of Eltabbar's grim legacy, from greedy landlords and the City Watch to the demon lord Eltab and the wild magic lurking in the catacombs beneath their feet.
 
-Vaelis scanned the crowded bridge, spotting fine silk bolts from Ven Terrytooth, pricey spyglasses from Val Vann, and jars of rare spices. Barleighann bought fresh fruit for two silver pieces and tossed a peach to Jaq before the group entered Lin's Capes and Cloaks. Shopkeeper [[Teeva Lin]] displayed luxury garments, including a four-thousand-gold *Cape of the Mountebank*. Wren scoffed at the cheaper cloaks and exited the boutique, while Jaq feigned boredom with the stock and urged Barleighann to claim a birthday treat.
+Vaelis scanned the crowded bridge, spotting fine silk bolts from Ven Terrytooth, pricey spyglasses from Val Vann, and jars of rare spices. Barleighann bought fresh fruit for two silver pieces and tossed a peach to Jaq before the group entered Lin's Capes and Cloaks. Shopkeeper [[Teeva Lin]] displayed luxury garments, including a four-thousand-gold _Cape of the Mountebank_. Wren scoffed at the cheaper cloaks and exited the boutique, while Jaq feigned boredom with the stock and urged Barleighann to claim a birthday treat.
 
 Eager to slash the price, Barleighann slid a hidden claw into the Cape of the Mountebank and exposed a fresh tear. Jaq accused Teeva Lin of selling moth-eaten junk while Wren cast Minor Illusion from the street to send a phantom moth fluttering through the shop. Rattled by Jaq's blistering sales pitch, the panicked merchant dropped the price to two thousand gold. Jaq covered half the cost as a gift, and Barleighann distracted Teeva Lin with counter chocolates to slip her nine hundred gold instead of one thousand.
 
@@ -22,32 +23,35 @@ Jaq repaired the torn cape with a quick spell on the street, but their victory l
 
 > [!quote]
 > "Why are there sandals with straps now? I don't get it."
+>
 > - Cydrian
-> 
-> *Cydrian struggled with modern fashion, coinage, and writing paper, preferring papyrus scraps and a personal abacus to track her gold.*
+>
+> _Cydrian struggled with modern fashion, coinage, and writing paper, preferring papyrus scraps and a personal abacus to track her gold._
 
 > [!quote]
 > "And that is how you get a deal and a seal. Enjoy that sugar plum. You deserve it."
+>
 > - Jaq
 >
-> *After convincing Teeva Lin that moth-eaten stock ruined a four-thousand-gold cape, Jaq split the two-thousand-gold price and mended the claw tear on the street.*
+> _After convincing Teeva Lin that moth-eaten stock ruined a four-thousand-gold cape, Jaq split the two-thousand-gold price and mended the claw tear on the street._
 
 > [!quote]
 > "I love a bargain. Thank you. That's very nice. Thank you. Good luck with your little shop. It's so cute."
+>
 > - Barleighann
-> 
-> *Barleighann delivered polite praise seconds after tearing the merchant's cape and shortchanging her by one hundred gold.*
+>
+> _Barleighann delivered polite praise seconds after tearing the merchant's cape and shortchanging her by one hundred gold._
 
 > [!moment]
 > **Six green-eyed skeletons erupted into the crowded Eltabar Bazaar, halting Market First Day in panic.**
-> 
-> *Seconds after the party fleeced Lin's Capes and Cloaks, undead ambushers scattered the crowd and forced the companions into a cliffhanger initiative roll.*
+>
+> _Seconds after the party fleeced Lin's Capes and Cloaks, undead ambushers scattered the crowd and forced the companions into a cliffhanger initiative roll._
 
 ## Scenes
 
 ### Memories of the Circus & Eltabbar
 
-*Five former circus performers pool their memories of Eltabbar's brutal hierarchy and demonic past.*
+_Five former circus performers pool their memories of Eltabbar's brutal hierarchy and demonic past._
 
 - The party established their shared origin in a traveling circus that Red Wizards shattered after the troupe entered Thay wearing red.
 - Barleighann (History 8) recalled that Thay's strongest Red Wizards keep homes in Eltabbar, a major hub for magical production and trade.
@@ -58,7 +62,7 @@ Jaq repaired the torn cape with a quick spell on the street, but their victory l
 
 ### Market Day & the Cloak Shop Con
 
-*The companions browse the Bazaar Bridge stalls before running a brazen scam inside Lin's Capes and Cloaks.*
+_The companions browse the Bazaar Bridge stalls before running a brazen scam inside Lin's Capes and Cloaks._
 
 - Vaelis rolled a 23 on Investigation/Perception to scan the bridge, spotting Ven Terrytooth's silk tent (10–30 GP per bolt), Val Vann's spyglasses (1,000–5,000 GP), and a spice stall.
 - Barleighann bought fresh fruit for 2 SP and handed a peach to Jaq before the group entered Lin's Capes and Cloaks.
@@ -72,7 +76,7 @@ Jaq repaired the torn cape with a quick spell on the street, but their victory l
 
 ### Skeletons on the Bridge
 
-*Screams scatter the Bazaar Ward crowd as glowing-eyed skeletons emerge to block the party's afternoon stroll.*
+_Screams scatter the Bazaar Ward crowd as glowing-eyed skeletons emerge to block the party's afternoon stroll._
 
 - Panicked screams rang across the bridge as six skeletons with glowing green eyes appeared in the market.
 - The GM ruled every tile on the bridge as difficult terrain due to the fleeing crowd.
@@ -123,7 +127,7 @@ A popular Eltabbar tavern recalled by Vaelis as the prime spot in the city for d
 
 ### Cape of the Mountebank
 
-A non-attunement magic cape that lets the wearer cast *Dimension Door* a single time per day, leaving a cloud of smoke behind. Priced at 4,000 GP, Jaq and Barleighann acquired it for 1,900 GP through fraud and distraction.
+A non-attunement magic cape that lets the wearer cast _Dimension Door_ a single time per day, leaving a cloud of smoke behind. Priced at 4,000 GP, Jaq and Barleighann acquired it for 1,900 GP through fraud and distraction.
 
 ### Cloak of Many Fashions
 
@@ -177,7 +181,7 @@ Mike explained that Vaelis reflects his customer-service work persona pushed to 
 
 ### Les Misérables & Rogue Accents
 
-Kaylee's attempt at a Cajun accent for Jaq kept sliding into Irish, which Mike blamed on her hard cider. A mention of unionizing spiraled into *Les Misérables* singing, roasting Russell Crowe's close-ups, and pitching an "oops all bards" musical one-shot.
+Kaylee's attempt at a Cajun accent for Jaq kept sliding into Irish, which Mike blamed on her hard cider. A mention of unionizing spiraled into _Les Misérables_ singing, roasting Russell Crowe's close-ups, and pitching an "oops all bards" musical one-shot.
 
 ### Circle of the Buc-ee's & Furry Picnics
 
@@ -185,4 +189,4 @@ Jojo mentioned a comedic mascot druid subclass, prompting Mike to coin "Circle o
 
 ### Gumbo Seasoning & High-Level Spells
 
-While Kaylee weighed spell picks such as *Heroes' Feast*, *Legend Lore*, *Telepathic Bond*, and *Otto's Irresistible Dance*, she, Mike, and Jojo debated Tony Chachere's versus Slap Ya Mama seasoning for gumbo and jambalaya.
+While Kaylee weighed spell picks such as _Heroes' Feast_, _Legend Lore_, _Telepathic Bond_, and _Otto's Irresistible Dance_, she, Mike, and Jojo debated Tony Chachere's versus Slap Ya Mama seasoning for gumbo and jambalaya.
