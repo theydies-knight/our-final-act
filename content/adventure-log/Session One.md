@@ -17,11 +17,11 @@ title: Real Bazaar in Eltabbar
 
 ## Story Summary
 
-**Circus roots in Eltabbar.** Five former circus performers—[[Barleighann]], [[Cidrian Lythe|Cidrian]], [[Jaq]], [[Vaelis Duskborn|Vaelis]], and [[Wren 'Sixx' Bran|Wren]]—walked [[Eltabbar]] on the first day of Tarsakh. Years ago, [[Red Wizards]] crushed their troupe for wearing red in violation of Thayan law. Now running an underground speakeasy in the Warehouse Ward, they crossed into the Bazaar Ward and recalled the city's greedy landlords, the City Watch, the demon lord Eltab, and the wild magic lurking in the catacombs below.
+**Circus roots in Eltabbar.** Five former circus performers—[[Barleighann]], [[Cidrian Lythe|Cidrian]], [[Jaq]], [[Vaelis Duskborn|Vaelis]], and [[Wren 'Sixx' Bran|Wren]]—walked [[Eltabbar]] on the first day of Tarsakh. Years ago, Red Wizards crushed their troupe for wearing red in violation of Thayan law. Now running an underground speakeasy in the Warehouse Ward, they crossed into the Bazaar Ward and recalled the city's greedy landlords, the City Watch, the demon lord Eltab, and the wild magic lurking in the catacombs below.
 
 **Browsing the Bazaar Bridge.** Vaelis scanned the crowded bridge, spotting fine silk bolts from Ven Terrytooth, pricey spyglasses from Val Vann, and jars of rare spices. Barleighann bought fresh fruit for 2 sp and tossed a peach to Jaq before the group entered Lin's Capes and Cloaks, where [[Teeva Lin]] displayed luxury garments including a 4,000 gp *Cape of the Mountebank*. Wren scoffed at the cheaper cloaks and stepped outside while Jaq feigned boredom and urged Barleighann to take a birthday treat.
 
-**The cloak shop con.** Barleighann slid a hidden claw into the *Cape of the Mountebank* to expose a fresh tear. Jaq accused [[Teeva Lin]] of selling moth-eaten junk while Wren cast *Minor Illusion* from the street to flutter a phantom moth inside. Rattled, the merchant slashed the price to 2,000 gp. Jaq covered 1,000 gp as a gift, and Barleighann distracted her with counter chocolates to slip her 900 gp instead of 1,000 gp.
+**The cloak shop con.** Barleighann slid a hidden claw into the *Cape of the Mountebank* to expose a fresh tear. Jaq accused Teeva Lin of selling moth-eaten junk while Wren cast *Minor Illusion* from the street to flutter a phantom moth inside. Rattled, the merchant slashed the price to 2,000 gp. Jaq covered 1,000 gp as a gift, and Barleighann distracted her with counter chocolates to slip her 900 gp instead of 1,000 gp.
 
 **Market Day cliffhanger.** Jaq repaired the torn cape on the street with *Mending*, but the victory lasted seconds. A piercing scream shattered the festival as commoners stampeded across the bridge and 6 skeletons with glowing green eyes erupted into the plaza. Barleighann snapped into action with sharp reflexes as the session closed on a cliffhanger.
 
@@ -41,13 +41,13 @@ title: Real Bazaar in Eltabbar
 > "I love a bargain. Thank you. That's very nice. Thank you. Good luck with your little shop. It's so cute."
 
 > [!example] Skeleton Ambush in the Bazaar
-> Six green-eyed skeletons erupted into the crowded [[Eltabbar]] Bazaar, halting Market First Day in panic. Seconds after the party fleeced Lin's Capes and Cloaks, undead ambushers scattered the crowd and forced a cliffhanger initiative roll.
+> Six green-eyed skeletons erupted into the crowded Eltabbar Bazaar, halting Market First Day in panic. Seconds after the party fleeced Lin's Capes and Cloaks, undead ambushers scattered the crowd and forced a cliffhanger initiative roll.
 
 ## Scene Breakdown
 
 ### Memories of the Circus & Eltabbar
 
-The five former circus performers pooled their memories of [[Eltabbar]]'s brutal hierarchy and demonic past as they walked toward Market First Day. They revisited how [[Red Wizards]] shattered their traveling troupe for wearing red in Thay.
+The five former circus performers pooled their memories of Eltabbar's brutal hierarchy and demonic past as they walked toward Market First Day. They revisited how Red Wizards shattered their traveling troupe for wearing red in Thay.
 
 Barleighann recalled that Thay's strongest Red Wizards keep homes in Eltabbar, a major hub of magical production and trade. Cydrian noted the stark gap between wealthy mages and laborers squeezed by greedy landlords. Wren warned that the City Watch patrols entrances, communicates with the Warehouse Ward fortress, and fines minor offenders—so locals settle disputes without them. Jaq recounted how Eltabbar's founder allied with the demon lord Eltab in the Abyss to win independence from Mulhorand before the Red Wizards betrayed him and turned the city into his prison. Vaelis added that wild magic and Eltab's lingering energy draw aberrations and demons into the catacombs, flagging the Crystal Ball Inn as the top spot for drinks and rest.
 
@@ -60,7 +60,7 @@ Barleighann recalled that Thay's strongest Red Wizards keep homes in Eltabbar, a
 
 The companions browsed the Bazaar Bridge stalls before running a brazen scam inside Lin's Capes and Cloaks. Vaelis spotted Ven Terrytooth's silk tent (10–30 gp per bolt), Val Vann's spyglasses (1,000–5,000 gp), and a spice stall. Barleighann bought fresh fruit for 2 sp and handed a peach to Jaq.
 
-Inside, [[Teeva Lin]] showed off a *Cape of the Mountebank* (4,000 gp), *Cloak of Arachnida* (40,000 gp), *Cloak of Billowing* (100 gp), and *Cloak of Many Fashions* (100 gp). Wren swished his own *Cloak of Many Fashions* and stepped onto the street; Jaq lit a cigarette, stepped out, and urged Barleighann to treat herself. Barleighann discreetly punctured the *Cape of the Mountebank* with a claw, Jaq blasted the "moth-eaten" stock, and Wren cast *Minor Illusion* through the window to flutter a phantom moth inside. Teeva Lin panicked and cut the price to 2,000 gp. Jaq paid 1,000 gp as a birthday gift, Barleighann distracted Teeva Lin with counter chocolates (with Jaq's help) to pass 900 gp instead of 1,000 gp, and Jaq cast *Mending* outside to fix the tear.
+Inside, Teeva Lin showed off a *Cape of the Mountebank* (4,000 gp), *Cloak of Arachnida* (40,000 gp), *Cloak of Billowing* (100 gp), and *Cloak of Many Fashions* (100 gp). Wren swished his own *Cloak of Many Fashions* and stepped onto the street; Jaq lit a cigarette, stepped out, and urged Barleighann to treat herself. Barleighann discreetly punctured the *Cape of the Mountebank* with a claw, Jaq blasted the "moth-eaten" stock, and Wren cast *Minor Illusion* through the window to flutter a phantom moth inside. Teeva Lin panicked and cut the price to 2,000 gp. Jaq paid 1,000 gp as a birthday gift, Barleighann distracted Teeva Lin with counter chocolates (with Jaq's help) to pass 900 gp instead of 1,000 gp, and Jaq cast *Mending* outside to fix the tear.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Vaelis:** Investigation/Perception 23 (spotted Ven Terrytooth's silk at 10–30 gp, Val Vann's spyglasses at 1,000–5,000 gp, and spice stall).
