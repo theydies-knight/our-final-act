@@ -2,191 +2,127 @@
 title: Real Bazaar in Eltabbar
 ---
 
-# Summary
+> [!info] Session 1 at a Glance
+> - **Route:** Warehouse Ward → Bazaar Ward / Bazaar Bridge ([[Eltabbar]]) → Lin's Capes and Cloaks → Bazaar Bridge
+> - **Current Location:** Bazaar Bridge, Bazaar Ward ([[Eltabbar]]), on the 1st day of Tarsakh (Market First Day)
+> - **Key Beats:** Five former circus performers recall Eltabbar's grim history, con [[Teeva Lin]] out of 2,100 gp in value on a *Cape of the Mountebank*, and face an ambush by 6 green-eyed skeletons on a Round 1 cliffhanger.
+> - **Party Status:** No rests needed yet. Every player starts with 1 Heroic Inspiration; 3/5 shared Story Points available (+1d4 with group consent). Bonus gold of 5,000 gp atop rolled wealth (Barleighann started at 5,517 gp after rolling 4, 5, 8 on 3d10). **Spent:** Barleighann 2 sp (fruit) + 900 gp (cape); Jaq 1,000 gp (cape). **Initiative:** Barleighann holds a Natural 20. **Sheet swap:** Vaelis traded Slasher for Skulker.
 
-Five former circus performers—[[Barleighann]], [[Cidrian Lythe|Cidrian]], [[Jaq]], [[Vaelis Duskborn|Vaelis]], and [[Wren 'Sixx' Bran|Wren]]—strolled across [[Eltabbar]] on the first day of Tarsakh. In years past, [[Red Wizards]] crushed their traveling troupe because wearing red violated Thayan law. The five companions maintained an underground speakeasy in the Warehouse Ward. As they wandered into the bustling Bazaar Ward for Market First Day, each adventurer recalled fragments of Eltabbar's grim legacy, from greedy landlords and the City Watch to the demon lord Eltab and the wild magic lurking in the catacombs beneath their feet.
+## Active Threads
 
-Vaelis scanned the crowded bridge, spotting fine silk bolts from Ven Terrytooth, pricey spyglasses from Val Vann, and jars of rare spices. Barleighann bought fresh fruit for two silver pieces and tossed a peach to Jaq before the group entered Lin's Capes and Cloaks. Shopkeeper [[Teeva Lin]] displayed luxury garments, including a four-thousand-gold _Cape of the Mountebank_. Wren scoffed at the cheaper cloaks and exited the boutique, while Jaq feigned boredom with the stock and urged Barleighann to claim a birthday treat.
+- **Skeleton Ambush in the Bazaar Ward:** 6 skeletons with glowing green eyes crashed Market First Day. Combat begins next session with every bridge tile as difficult terrain; Barleighann holds a Natural 20 initiative to pick her turn placement.
+- **The Warehouse Ward Bastion:** The companions plan to build a carnival-themed speakeasy and operations hub in the Warehouse Ward, weighing names like the Red Room, Ace in the Hole, Encore Enclave, and the House of Mirrors.
+- **Wren's Hidden Agenda:** Using the alias Sixx with strangers, Wren signed warlock pacts without reading the fine print and came to Thay to spark resistance against the [[Red Wizards]].
+- **Character Sheet & Spell Business:** Vaelis traded Slasher for Skulker; Jaq must finish picking Level 11 spells and rolling hit points before combat starts.
 
-Eager to slash the price, Barleighann slid a hidden claw into the Cape of the Mountebank and exposed a fresh tear. Jaq accused Teeva Lin of selling moth-eaten junk while Wren cast Minor Illusion from the street to send a phantom moth fluttering through the shop. Rattled by Jaq's blistering sales pitch, the panicked merchant dropped the price to two thousand gold. Jaq covered half the cost as a gift, and Barleighann distracted Teeva Lin with counter chocolates to slip her nine hundred gold instead of one thousand.
+## Story Summary
 
-Jaq repaired the torn cape with a quick spell on the street, but their victory lasted mere seconds. A piercing scream shattered the festive bazaar as terrified commoners scrambled across the bridge. Six skeletons with glowing green eyes erupted into the plaza, turning the packed thoroughfare into a maze of fleeing citizens. Barleighann sprang into action with sharp reflexes, seizing a prime spot in the coming brawl as the session closed on a cliffhanger.
+**Circus roots in Eltabbar.** Five former circus performers—[[Barleighann]], [[Cidrian Lythe|Cidrian]], [[Jaq]], [[Vaelis Duskborn|Vaelis]], and [[Wren 'Sixx' Bran|Wren]]—walked [[Eltabbar]] on the first day of Tarsakh. Years ago, [[Red Wizards]] crushed their troupe for wearing red in violation of Thayan law. Now running an underground speakeasy in the Warehouse Ward, they crossed into the Bazaar Ward and recalled the city's greedy landlords, the City Watch, the demon lord Eltab, and the wild magic lurking in the catacombs below.
 
-## Threads
+**Browsing the Bazaar Bridge.** Vaelis scanned the crowded bridge, spotting fine silk bolts from Ven Terrytooth, pricey spyglasses from Val Vann, and jars of rare spices. Barleighann bought fresh fruit for 2 sp and tossed a peach to Jaq before the group entered Lin's Capes and Cloaks, where [[Teeva Lin]] displayed luxury garments including a 4,000 gp *Cape of the Mountebank*. Wren scoffed at the cheaper cloaks and stepped outside while Jaq feigned boredom and urged Barleighann to take a birthday treat.
 
-- **Skeleton Ambush in the Bazaar Ward**: Six skeletons with glowing green eyes crashed Market First Day. Combat begins in the next session, with every tile on the bridge treated as difficult terrain due to panicking crowds, and Barleighann holds a Natural 20 initiative to pick her turn placement.
-- **The Warehouse Ward Bastion**: The companions intend to build a carnival-themed speakeasy and operations hub in the Warehouse Ward, weighing names such as the Red Room, Ace in the Hole, Encore Enclave, and the House of Mirrors.
-- **Wren's Hidden Agenda**: Using the alias Sixx with strangers, Wren signed warlock pacts without reading the fine print and came to Thay to spark resistance against the Red Wizards.
-- **Character Sheet & Spell Business**: Vaelis traded the Slasher feat for Skulker, and Jaq must finish picking her Level 11 spells and rolling hit points before combat starts.
+**The cloak shop con.** Barleighann slid a hidden claw into the *Cape of the Mountebank* to expose a fresh tear. Jaq accused [[Teeva Lin]] of selling moth-eaten junk while Wren cast *Minor Illusion* from the street to flutter a phantom moth inside. Rattled, the merchant slashed the price to 2,000 gp. Jaq covered 1,000 gp as a gift, and Barleighann distracted her with counter chocolates to slip her 900 gp instead of 1,000 gp.
+
+**Market Day cliffhanger.** Jaq repaired the torn cape on the street with *Mending*, but the victory lasted seconds. A piercing scream shattered the festival as commoners stampeded across the bridge and 6 skeletons with glowing green eyes erupted into the plaza. Barleighann snapped into action with sharp reflexes as the session closed on a cliffhanger.
 
 ## Memorable Moments
 
-> [!quote]
+> [!quote] Cydrian — *struggling with modern fashion, coinage, and writing paper*
 > "Why are there sandals with straps now? I don't get it."
 >
-> - Cydrian
->
-> _Cydrian struggled with modern fashion, coinage, and writing paper, preferring papyrus scraps and a personal abacus to track her gold._
+> *Preferred papyrus scraps and a personal abacus to track her gold.*
 
-> [!quote]
+> [!quote] Jaq — *after talking Teeva Lin down on the Cape of the Mountebank*
 > "And that is how you get a deal and a seal. Enjoy that sugar plum. You deserve it."
 >
-> - Jaq
->
-> _After convincing Teeva Lin that moth-eaten stock ruined a four-thousand-gold cape, Jaq split the two-thousand-gold price and mended the claw tear on the street._
+> *Split the 2,000 gp price as a gift and mended the claw tear out on the street.*
 
-> [!quote]
+> [!quote] Barleighann — *seconds after tearing the cape and shortchanging the merchant by 100 gp*
 > "I love a bargain. Thank you. That's very nice. Thank you. Good luck with your little shop. It's so cute."
->
-> - Barleighann
->
-> _Barleighann delivered polite praise seconds after tearing the merchant's cape and shortchanging her by one hundred gold._
 
-> [!moment]
-> **Six green-eyed skeletons erupted into the crowded Eltabar Bazaar, halting Market First Day in panic.**
->
-> _Seconds after the party fleeced Lin's Capes and Cloaks, undead ambushers scattered the crowd and forced the companions into a cliffhanger initiative roll._
+> [!example] Skeleton Ambush in the Bazaar
+> Six green-eyed skeletons erupted into the crowded [[Eltabbar]] Bazaar, halting Market First Day in panic. Seconds after the party fleeced Lin's Capes and Cloaks, undead ambushers scattered the crowd and forced a cliffhanger initiative roll.
 
-## Scenes
+## Scene Breakdown
 
 ### Memories of the Circus & Eltabbar
 
-_Five former circus performers pool their memories of Eltabbar's brutal hierarchy and demonic past._
+The five former circus performers pooled their memories of [[Eltabbar]]'s brutal hierarchy and demonic past as they walked toward Market First Day. They revisited how [[Red Wizards]] shattered their traveling troupe for wearing red in Thay.
 
-- The party established their shared origin in a traveling circus that Red Wizards shattered after the troupe entered Thay wearing red.
-- Barleighann (History 8) recalled that Thay's strongest Red Wizards keep homes in Eltabbar, a major hub for magical production and trade.
-- Cydrian (History 11) noted the stark gap between wealthy mages and struggling laborers squeezed by greedy landlords.
-- Wren (History 15) warned that the City Watch patrols entrances, communicates with the Warehouse Ward fortress, and fines minor offenders, leading locals to handle disputes without the Watch.
-- Jaq recounted how Eltabbar's founder allied with the demon lord Eltab in the Abyss to win independence from Mulhorand before Red Wizards betrayed Eltab and shaped the city into a prison.
-- Vaelis added that wild magic and Eltab's lingering energy draw aberrations and demons into Eltabbar's catacombs, flagging the Crystal Ball Inn as the top spot for drinks and rest.
+Barleighann recalled that Thay's strongest Red Wizards keep homes in Eltabbar, a major hub of magical production and trade. Cydrian noted the stark gap between wealthy mages and laborers squeezed by greedy landlords. Wren warned that the City Watch patrols entrances, communicates with the Warehouse Ward fortress, and fines minor offenders—so locals settle disputes without them. Jaq recounted how Eltabbar's founder allied with the demon lord Eltab in the Abyss to win independence from Mulhorand before the Red Wizards betrayed him and turned the city into his prison. Vaelis added that wild magic and Eltab's lingering energy draw aberrations and demons into the catacombs, flagging the Crystal Ball Inn as the top spot for drinks and rest.
+
+> [!abstract]- Full Combat & Roll Log
+> - **Barleighann:** History 8 (Thay's strongest Red Wizards keep homes in Eltabbar).
+> - **Cydrian:** History 11 (wealth gap and greedy landlords).
+> - **Wren:** History 15 (City Watch patrols, Warehouse Ward fortress, fines).
 
 ### Market Day & the Cloak Shop Con
 
-_The companions browse the Bazaar Bridge stalls before running a brazen scam inside Lin's Capes and Cloaks._
+The companions browsed the Bazaar Bridge stalls before running a brazen scam inside Lin's Capes and Cloaks. Vaelis spotted Ven Terrytooth's silk tent (10–30 gp per bolt), Val Vann's spyglasses (1,000–5,000 gp), and a spice stall. Barleighann bought fresh fruit for 2 sp and handed a peach to Jaq.
 
-- Vaelis rolled a 23 on Investigation/Perception to scan the bridge, spotting Ven Terrytooth's silk tent (10–30 GP per bolt), Val Vann's spyglasses (1,000–5,000 GP), and a spice stall.
-- Barleighann bought fresh fruit for 2 SP and handed a peach to Jaq before the group entered Lin's Capes and Cloaks.
-- Teeva Lin showcased the Cape of the Mountebank (4,000 GP), Cloak of Arachnida (40,000 GP), Cloak of Billowing (100 GP), and Cloak of Many Fashions (100 GP); Wren swished his own Cloak of Many Fashions and walked into the street.
-- Jaq lit a cigarette, exited the shop, and pushed Barleighann to treat herself.
-- Barleighann used a claw to puncture the Cape of the Mountebank, scoring a dirty 20 on Sleight of Hand to hide the sabotage.
-- Jaq blasted the merchant's "moth-eaten" stock while Wren cast Minor Illusion from the window to send a phantom moth fluttering through the shop.
-- Aided by Wren's illusion, Jaq rolled a critical 32 on Deception with Advantage, rattling Teeva Lin into slashing the price to 2,000 GP.
-- Jaq covered 1,000 GP as a birthday gift, and Barleighann distracted Teeva Lin with counter chocolates (with Jaq's help) to pass 900 GP instead of 1,000 GP on a 17 Sleight of Hand roll with Advantage.
-- Jaq cast Mending on the street to fix the claw tear in Barleighann's new cape.
+Inside, [[Teeva Lin]] showed off a *Cape of the Mountebank* (4,000 gp), *Cloak of Arachnida* (40,000 gp), *Cloak of Billowing* (100 gp), and *Cloak of Many Fashions* (100 gp). Wren swished his own *Cloak of Many Fashions* and stepped onto the street; Jaq lit a cigarette, stepped out, and urged Barleighann to treat herself. Barleighann discreetly punctured the *Cape of the Mountebank* with a claw, Jaq blasted the "moth-eaten" stock, and Wren cast *Minor Illusion* through the window to flutter a phantom moth inside. Teeva Lin panicked and cut the price to 2,000 gp. Jaq paid 1,000 gp as a birthday gift, Barleighann distracted Teeva Lin with counter chocolates (with Jaq's help) to pass 900 gp instead of 1,000 gp, and Jaq cast *Mending* outside to fix the tear.
+
+> [!abstract]- Full Combat & Roll Log
+> - **Vaelis:** Investigation/Perception 23 (spotted Ven Terrytooth's silk at 10–30 gp, Val Vann's spyglasses at 1,000–5,000 gp, and spice stall).
+> - **Barleighann:** Sleight of Hand dirty 20 (concealed claw puncture in the *Cape of the Mountebank*); spent 2 sp on fruit.
+> - **Wren:** Cast *Minor Illusion* (moth) from the window, granting Jaq Advantage on Deception.
+> - **Jaq:** Deception critical 32 with Advantage (price dropped from 4,000 gp to 2,000 gp); paid 1,000 gp.
+> - **Barleighann:** Sleight of Hand 17 with Advantage (Jaq helped) to pass 900 gp instead of 1,000 gp.
+> - **Jaq:** Cast *Mending* on the street to repair the cape.
 
 ### Skeletons on the Bridge
 
-_Screams scatter the Bazaar Ward crowd as glowing-eyed skeletons emerge to block the party's afternoon stroll._
+Panicked screams scattered the Bazaar Ward crowd as 6 skeletons with glowing green eyes emerged into the market. The session paused right before Round 1 due to player schedule limits.
 
-- Panicked screams rang across the bridge as six skeletons with glowing green eyes appeared in the market.
-- The GM ruled every tile on the bridge as difficult terrain due to the fleeing crowd.
-- The party rolled initiative; Barleighann scored a Natural 20, earning the right to pick her turn placement.
-- The session paused on the cusp of round one due to player schedule limits.
+> [!abstract]- Full Combat & Roll Log
+> - **Terrain:** Every tile on the Bazaar Bridge ruled difficult terrain due to fleeing crowds.
+> - **Initiative:** Party rolled initiative; Barleighann rolled a Natural 20 (picks turn placement).
 
-## NPCs
+## Quick Reference
 
-### Teeva Lin
+**NPCs & Creatures**
 
-A cultured human noble who owns Lin's Capes and Cloaks in the Bazaar Ward. Barleighann and Jaq conned her with a fake claw tear and an illusionary moth, dropping the price of a Cape of the Mountebank from 4,000 GP to 1,900 GP.
+| Name | Role & Session Status |
+| --- | --- |
+| [[Teeva Lin]] | Cultured human noble; owns Lin's Capes and Cloaks. Conned out of 2,100 gp in value (4,000 gp → 1,900 gp). |
+| Ven Terrytooth | Genial orc textile merchant on the northern Bazaar Bridge; sells silk bolts (no red) for 10–30 gp. |
+| Val Vann | Serious, bespectacled human merchant at central tents; sells grandfather-crafted spyglasses for 1,000–5,000 gp. |
+| Eltab | Ancient demon lord betrayed by Red Wizards who turned Eltabbar into his prison; escaped, but lingering energy draws demons/aberrations to the catacombs. |
 
-### Ven Terrytooth
+**Locations**
 
-A genial orc textile merchant operating from the northern Bazaar Bridge tents. Vaelis spotted him selling bolts of fine silk in every color except red for 10 to 30 GP.
+| Name | Details |
+| --- | --- |
+| [[Eltabbar]] | Thay's plateau capital with Venetian-style canals, stark class divides, catacombs steeped in wild magic, and Red Wizard towers. |
+| Bazaar Ward | Central district hosting Market First Day on the Bazaar Bridge; cranes flew over blooming trees until 6 skeletons triggered a stampede. |
+| Lin's Capes and Cloaks | Fashionable boutique along the southern edge of the Bazaar Bridge; site of the *Cape of the Mountebank* con. |
+| Warehouse Ward | Working-class canal district with a military fortress; chosen site for the party's future speakeasy bastion. |
+| Crystal Ball Inn | Popular tavern recalled by Vaelis as the top spot in Eltabbar for drinks and lodging. |
 
-### Val Vann
+**Notable Loot & Items**
 
-A serious, bespectacled human merchant tending the central tents on the Bazaar Bridge. Vaelis noticed her selling high-end spyglasses crafted by her grandfather for 1,000 to 5,000 GP.
+| Item | Details & Cost |
+| --- | --- |
+| *Cape of the Mountebank* | Non-attunement; *Dimension Door* 1/day with smoke cloud. Listed 4,000 gp, bought for 1,900 gp (Jaq 1,000 gp, Barleighann 900 gp), mended by Jaq. |
+| *Cloak of Many Fashions* | Listed 100 gp at Lin's Capes and Cloaks. Wren wears one of his own. |
+| *Cloak of Arachnida* | Rare garment displayed at Lin's Capes and Cloaks (40,000 gp). |
+| *Cloak of Billowing* | Common magic garment displayed at Lin's Capes and Cloaks (100 gp). |
+| Bazaar Goods | Fresh fruit (2 sp, peach given to Jaq); silk bolts (10–30 gp); spyglasses (1,000–5,000 gp); rare spice jars. |
 
-### Eltab
+**Spells & Resources Used**
 
-An ancient demon lord who helped Eltabbar's founder overthrow Mulhorand before the Red Wizards betrayed him and turned the city into his prison. Though he escaped, his lingering energy draws demons and aberrations into the catacombs.
-
-## Locations
-
-### Eltabbar
-
-Thay's capital city, built on a plateau with Venetian-style canals and stark class divides. Wild magic from Eltab's imprisonment infests its catacombs, while Red Wizards enforce strict laws from towers above.
-
-### Bazaar Ward
-
-A central district of Eltabbar hosting the Market First Day festival on the Bazaar Bridge. Cranes flew over blooming trees until six green-eyed skeletons triggered a stampede.
-
-### Lin's Capes and Cloaks
-
-A fashionable shop along the southern edge of the Bazaar Bridge. Barleighann and Jaq bamboozled its owner out of 2,100 GP in value on a Cape of the Mountebank.
-
-### Warehouse Ward
-
-A working-class district along the canals that houses a military fortress and serves as the party's chosen site for a future speakeasy bastion.
-
-### Crystal Ball Inn
-
-A popular Eltabbar tavern recalled by Vaelis as the prime spot in the city for drinks and lodging.
-
-## Items
-
-### Cape of the Mountebank
-
-A non-attunement magic cape that lets the wearer cast _Dimension Door_ a single time per day, leaving a cloud of smoke behind. Priced at 4,000 GP, Jaq and Barleighann acquired it for 1,900 GP through fraud and distraction.
-
-### Cloak of Many Fashions
-
-A 100 GP magic cloak sold at Lin's Capes and Cloaks. Wren wears one of his own and swished it upon exiting the shop.
-
-### Cloak of Arachnida
-
-A rare magic garment priced at 40,000 GP on display inside Teeva Lin's boutique.
-
-### Cloak of Billowing
-
-A common magic garment priced at 100 GP on display inside Teeva Lin's boutique.
-
-### Bazaar Goods
-
-Barleighann bought fresh fruit for 2 SP and gave a peach to Jaq. Vaelis cataloged Ven Terrytooth's silk bolts (10–30 GP), Val Vann's spyglasses (1,000–5,000 GP), and jars of rare spices.
-
-## Spells
-
-### Minor Illusion
-
-Wren cast this cantrip from the street to conjure a fluttering moth inside Teeva Lin's shop, granting Jaq Advantage on her Deception check.
-
-### Mending
-
-Jaq cast this cantrip on the street to repair the claw hole Barleighann tore in the Cape of the Mountebank.
-
-## Resources
-
-### Heroic Inspiration
-
-Every player started the campaign with one Heroic Inspiration, granting a die reroll.
-
-### Story Points
-
-Three of five shared Story Points sit on the table. With group consent, a player may spend one to add 1d4 to a roll.
-
-### Starting Gold & Spending
-
-Each character received a 5,000 GP bonus atop rolled wealth; Barleighann rolled 4, 5, and 8 on 3d10 for 5,517 GP total. Barleighann spent 2 SP on fruit and 900 GP on the cape, while Jaq spent 1,000 GP.
-
-### Skulker Feat
-
-Vaelis swapped his Slasher feat for Skulker during setup to match his Soulknife rogue's inconspicuous fighting style.
+| Entry | Session-Specific State Change |
+| --- | --- |
+| *Minor Illusion* | Wren conjured a fluttering moth inside Lin's Capes and Cloaks, giving Jaq Advantage on Deception. |
+| *Mending* | Jaq repaired the claw tear in Barleighann's *Cape of the Mountebank* on the street. |
+| Heroic Inspiration | Every player started with 1 Heroic Inspiration. |
+| Story Points | 3 of 5 shared Story Points on the table (+1d4 with group consent). |
+| Starting Gold | 5,000 gp bonus atop rolled wealth; Barleighann rolled 4, 5, 8 on 3d10 (5,517 gp total). Spent: Barleighann 900 gp + 2 sp; Jaq 1,000 gp. |
+| Skulker Feat | Vaelis swapped Slasher for Skulker during setup to match his Soulknife rogue style. |
 
 ## Table Banter
 
-### Character Masks & "Ballerina Feet"
-
-Mike explained that Vaelis reflects his customer-service work persona pushed to an extreme, while Feliz joked that a past character embodied unchecked ADHD and autism. Julie described Barleighann's true draconic form as an ugly, Komodo-inspired "dancer's foot" with bunions and iridescent wings paired with a pumpkin-spice-latte human disguise.
-
-### Les Misérables & Rogue Accents
-
-Kaylee's attempt at a Cajun accent for Jaq kept sliding into Irish, which Mike blamed on her hard cider. A mention of unionizing spiraled into _Les Misérables_ singing, roasting Russell Crowe's close-ups, and pitching an "oops all bards" musical one-shot.
-
-### Circle of the Buc-ee's & Furry Picnics
-
-Jojo mentioned a comedic mascot druid subclass, prompting Mike to coin "Circle of the Buc-ee's" and Kaylee to recount stumbling upon sixty people in expensive fursuits during a park picnic.
-
-### Gumbo Seasoning & High-Level Spells
-
-While Kaylee weighed spell picks such as _Heroes' Feast_, _Legend Lore_, _Telepathic Bond_, and _Otto's Irresistible Dance_, she, Mike, and Jojo debated Tony Chachere's versus Slap Ya Mama seasoning for gumbo and jambalaya.
+- **Character Masks & "Ballerina Feet":** Mike noted Vaelis exaggerates his customer-service persona, while Feliz joked about an old character's unchecked ADHD/autism. Julie described Barleighann's true draconic form as a Komodo-inspired "dancer's foot" with bunions and iridescent wings paired with a pumpkin-spice-latte human disguise.
+- ***Les Misérables* & Rogue Accents:** Kaylee's Cajun accent for Jaq kept sliding into Irish (blamed by Mike on her hard cider). Mentioning unionizing triggered *Les Misérables* singing, Russell Crowe close-up roasts, and an "oops all bards" musical one-shot pitch.
+- **Circle of the Buc-ee's & Furry Picnics:** Jojo mentioned a comedic mascot druid subclass, inspiring Mike's "Circle of the Buc-ee's" and Kaylee's story of stumbling onto 60 people in fursuits at a park picnic.
+- **Gumbo Seasoning & High-Level Spells:** While Kaylee weighed *Heroes' Feast*, *Legend Lore*, *Telepathic Bond*, and *Otto's Irresistible Dance*, she, Mike, and Jojo debated Tony Chachere's vs. Slap Ya Mama seasoning.

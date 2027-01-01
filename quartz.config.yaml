@@ -12,6 +12,8 @@ configuration:
     - private
     - templates
     - .obsidian
+    - .smart-env
+    - _index.md
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -49,7 +51,7 @@ plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
-      defaultDateType: modified
+      defaultDateType: created
       priority:
         - frontmatter
         - git
@@ -84,6 +86,8 @@ plugins:
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 50
+    options:
+      maxDepth: 2
     layout:
       position: right
       priority: 30
@@ -135,6 +139,8 @@ plugins:
     enabled: true
   - source: "@quartz-community/og-image"
     enabled: true
+    options:
+      colorScheme: darkMode
   - source: "@quartz-community/cname"
     enabled: true
   - source: "@quartz-community/canvas-page"
@@ -159,6 +165,14 @@ plugins:
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      localGraph:
+        depth: 2
+        repelForce: 0.8
+        fontSize: 0.4
+        tagExclude: [ adventure ]
+      globalGraph:
+        repelForce: 0.8
     layout:
       position: right
       priority: 10
@@ -250,11 +264,13 @@ plugins:
       includeAll: false
       includedProperties:
         - description
+        - summary
         - tags
         - aliases
         - affiliations
       excludedProperties: []
       hidePropertiesView: false
+      collapsed: false
     order: 5
     layout:
       position: beforeBody
@@ -271,6 +287,14 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+    enabled: true
+    options:
+      blockLanguage: zoommap
+      inlineBlockHeaderId: ZOOMMAP-DATA
+      maxInlineDataBytes: 0
+      defaultIconKey: pin-red
+    order: 55
 layout:
   groups:
     toolbar:

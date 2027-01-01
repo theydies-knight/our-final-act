@@ -34,31 +34,31 @@ During the debrief after each session, the players will have an opportunity to a
 # Home Rule: Hit Dice
 
 - General Rule: Reroll ones for hit dice rolled to restore HP at a short rest.
-- On Level Up: If you roll less than half the your Hit Die value, take the average. (Generally equal to half the die value plus one.
+- On Level Up: If you roll less than half your Hit Die value, take the average (generally equal to half the die value plus one).
 
-# Death Saving Throws:
+# Death Saving Throws
 
-- Less than 10 is a failure,
-- 10 or greater is a success,
-- Nat 20 restores 1 HP, you are prone,
-- Nat 1 counts for 2 failures,
+- Less than 10 is a failure.
+- 10 or greater is a success.
+- Nat 20 restores 1 HP; you are prone.
+- Nat 1 counts for 2 failures.
 
-# Rest Casting:
+# Rest Casting
 
-**_Rules as Intended._** Before taking a Long Rest, you may "Ready an Action" to cast long term spells when you start your day. (_Mage Armor, Gift of Alacrity, Hero's Feast, etc._) You must have the appropriate spell slot available _before_ resting. Rest Casting will allow you to benefit from these spells while benefitting from fully restored spell slots.
+**_Rules as Intended._** Before taking a Long Rest, you may "Ready an Action" to cast long-term spells when you start your day (_Mage Armor, Gift of Alacrity, Heroes' Feast, etc._). You must have the appropriate spell slot available _before_ resting. Rest Casting allows you to benefit from these spells while benefiting from fully restored spell slots.
 
 # Home Rule: Retreat
 
 In a dire situation when the party decides that retreat is the best option, the party may decide to take a **Full Retreat**. If a retreat is not possible for an encounter, the DM must specify _before_ initiative is rolled.
 
-## In order to execute a retreat:
+## In order to execute a retreat
 
 - A retreat can only be called during the turn of a conscious character who is under control of their faculties.
-- At least half of the party must be able to take the dash action without being slowed by a condition or difficult terrain. Spells and abilities that increase movement speed or grant teleportation are permissible.
+- At least half of the party must be able to take the Dash action without being slowed by a condition or difficult terrain. Spells and abilities that increase movement speed or grant teleportation are permissible.
 - Unconscious or immobile characters can be retrieved and carried within reason.
 
-## Consequences of a retreat:
+## Consequences of a retreat
 
 - All characters take 2 levels of exhaustion.
-- All characters lose 20% of their material wealth, half their rations, and half their ammo. Spellcasters lose access to 2 of their highest level spell slots until all exhaustion is cleared.
-- Story significant consequences.
+- All characters lose 20% of their material wealth, half their rations, and half their ammo. Spellcasters lose access to 2 of their highest-level spell slots until all exhaustion is cleared.
+- Story-significant consequences.
